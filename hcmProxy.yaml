@@ -13,4 +13,4 @@ payload:
   #- 'DOMAIN-KEYWORD,feishu'
 
   # 腾讯文档
-  #- 'DOMAIN-SUFFIX,docs.qq.com'
+  - 'DOMAIN-SUFFIX,docs.qq.com'
