@@ -1,11 +1,11 @@
 payload:
-  # 通过回家线路访问的家庭服务
+  # 家庭服务域名
   - 'DOMAIN-SUFFIX,lyx.fan'
-  
-  # 家庭内网
-  - 'IP-CIDR,192.168.7.0/24'
-  - 'IP-CIDR6,fddd::/48'
-  
-  # WireGuard 隧道内网
-  - 'IP-CIDR,10.0.0.0/24'
-  - 'IP-CIDR6,fd00::/64'
+
+  # 家庭 LAN
+  - 'IP-CIDR,192.168.7.0/24,no-resolve'
+  - 'IP-CIDR6,fddd::/48,no-resolve'
+
+  # WireGuard 隧道网段
+  - 'IP-CIDR,10.0.0.0/24,no-resolve'
+  - 'IP-CIDR6,fd00::/64,no-resolve'
