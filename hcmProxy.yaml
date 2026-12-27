@@ -1,6 +1,6 @@
 payload:    
   # Deepseek 临时工作
-  - 'DOMAIN,api.deepseek.com,墙外'
+  #- 'DOMAIN,api.deepseek.com,墙外'
   
   # YouTube 历史记录
   - 'DOMAIN,s.youtube.com'
@@ -13,4 +13,4 @@ payload:
   #- 'DOMAIN-KEYWORD,feishu'
 
   # 腾讯文档
-  - 'DOMAIN-SUFFIX,docs.qq.com'
+  #- 'DOMAIN-SUFFIX,docs.qq.com'
