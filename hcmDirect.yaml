@@ -28,3 +28,6 @@ payload:
   
   # 闲鱼版星巴克
   - 'DOMAIN,fk.yegeyucan.com'
+
+  # 物业
+  - 'DOMAIN-SUFFIX,hzbjwy.com'
