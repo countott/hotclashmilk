@@ -14,3 +14,9 @@ payload:
 
   # 腾讯文档
   #- 'DOMAIN-SUFFIX,docs.qq.com'
+
+  # Craft 笔记
+  - 'DOMAIN-SUFFIX,craft.do'
+  - 'DOMAIN-SUFFIX,craft.me'
+  - 'DOMAIN,img.craftdocs-media.com'
+  - 'DOMAIN,craft-media.craftdocs-cf-t1.com'
