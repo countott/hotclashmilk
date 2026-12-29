@@ -26,8 +26,9 @@ payload:
   # 小米安装包检测
   - 'DOMAIN,api.installer.xiaomi.com'
   
-  # 闲鱼版星巴克
+  # 闲鱼版代购
   - 'DOMAIN,fk.yegeyucan.com'
+  - 'DOMAIN,ihui.oaiod.com'
 
   # 物业
   - 'DOMAIN-SUFFIX,hzbjwy.com'
